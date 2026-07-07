@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sri Varshini S — Full Stack Developer</title>
+<meta name="description" content="Sri Varshini S is a Full Stack Developer specializing in React, Node.js and Java, with a live AI Mock Interview Coach and Electron-based Daily Habit Tracker in production.">
+<meta name="keywords" content="Sri Varshini S, Full Stack Developer, React Developer, Java Developer, Portfolio, Namakkal, Tamil Nadu">
+<meta name="author" content="Sri Varshini S">
+<meta property="og:title" content="Sri Varshini S — Full Stack Developer">
+<meta property="og:description" content="Portfolio of Sri Varshini S — React, Node.js, Java. Live projects, source code and contact.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👩‍💻</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+
+<div class="titlebar">
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle file explorer">☰</button>
+  <div class="titlebar-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="titlebar-path">sri-varshini-portfolio — Visual Studio Code</div>
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">
+    <svg id="iconMoon" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg id="iconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" style="display:none"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+</div>
+
+<div class="app">
+  <nav class="activitybar" aria-label="Primary navigation icons">
+    <button class="activity-icon active" data-target="hero" aria-label="Explorer" title="Explorer">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z" stroke="currentColor" stroke-width="1.6"/></svg>
+    </button>
+    <button class="activity-icon" data-target="projects" aria-label="Search" title="Search">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.6"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+    <button class="activity-icon" data-target="experience" aria-label="Source Control" title="Source Control">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="6" cy="6" r="2.3" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="18" r="2.3" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="6" r="2.3" stroke="currentColor" stroke-width="1.6"/><path d="M6 8.3V15.7M8.3 6H14a3 3 0 013 3v6.3" stroke="currentColor" stroke-width="1.6"/></svg>
+    </button>
+    <button class="activity-icon" data-target="contact" aria-label="Contact" title="Contact">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 5h16a1 1 0 011 1v12a1 1 0 01-1 1H4a1 1 0 01-1-1V6a1 1 0 011-1z" stroke="currentColor" stroke-width="1.6"/><path d="M3 6l9 7 9-7" stroke="currentColor" stroke-width="1.6"/></svg>
+    </button>
+  </nav>
+
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <aside class="sidebar" id="sidebar" aria-label="File explorer navigation">
+    <div class="sidebar-header">EXPLORER</div>
+    <div class="sidebar-section">
+      <div class="sidebar-title">▾ SRI-VARSHINI-PORTFOLIO</div>
+      <ul class="file-tree" role="tree">
+        <li><button class="file-node" data-target="hero"><span class="file-icon">📄</span>Hero.jsx</button></li>
+        <li><button class="file-node" data-target="about"><span class="file-icon">📝</span>About.md</button></li>
+        <li><button class="file-node" data-target="skills"><span class="file-icon">🧩</span>Skills.json</button></li>
+        <li class="folder-node">▾ <span class="file-icon">📁</span>Projects</li>
+        <li class="nested"><button class="file-node" data-target="projects"><span class="file-icon">⚛️</span>MockInterviewCoach.jsx</button></li>
+        <li class="nested"><button class="file-node" data-target="projects"><span class="file-icon">⚡</span>HabitTracker.js</button></li>
+        <li><button class="file-node" data-target="experience"><span class="file-icon">💼</span>Experience.md</button></li>
+        <li><button class="file-node" data-target="education"><span class="file-icon">🎓</span>Education.md</button></li>
+        <li><button class="file-node" data-target="contact"><span class="file-icon">☎️</span>Contact.js</button></li>
+      </ul>
+    </div>
+    <div class="sidebar-footer">
+      <a href="assets/Sri_Varshini_Resume.pdf" download class="sidebar-download">⬇ Resume.pdf</a>
+    </div>
+  </aside>
+
+  <main class="editor">
+    <div class="tabbar" id="tabbar" role="tablist" aria-label="Section tabs">
+      <button class="tab active" data-target="hero" role="tab" aria-selected="true"><span class="file-icon">📄</span>Hero.jsx <span class="tab-close">×</span></button>
+      <button class="tab" data-target="about" role="tab"><span class="file-icon">📝</span>About.md <span class="tab-close">×</span></button>
+      <button class="tab" data-target="skills" role="tab"><span class="file-icon">🧩</span>Skills.json <span class="tab-close">×</span></button>
+      <button class="tab" data-target="projects" role="tab"><span class="file-icon">⚛️</span>Projects.jsx <span class="tab-close">×</span></button>
+      <button class="tab" data-target="experience" role="tab"><span class="file-icon">💼</span>Experience.md <span class="tab-close">×</span></button>
+      <button class="tab" data-target="education" role="tab"><span class="file-icon">🎓</span>Education.md <span class="tab-close">×</span></button>
+      <button class="tab" data-target="contact" role="tab"><span class="file-icon">☎️</span>Contact.js <span class="tab-close">×</span></button>
+    </div>
+    <div class="breadcrumb" id="breadcrumb">portfolio &gt; src &gt; Hero.jsx</div>
+
+    <div class="editor-scroll" id="editorScroll">
+
+      <section class="code-section" id="hero" data-line-start="1">
+        <div class="section-inner hero-inner">
+          <p class="code-comment">// Hero.jsx — landing view</p>
+          <p class="code-line"><span class="kw">const</span> <span class="var">developer</span> = {"{"}</p>
+          <div class="hero-content">
+            <p class="hero-eyebrow"><span class="kw">status:</span> <span class="str">"open to work"</span> <span class="status-dot"></span></p>
+            <h1 class="hero-name">Sri Varshini S</h1>
+            <p class="hero-title">&lt;<span class="tag">FullStackDeveloper</span> /&gt;</p>
+            <p class="hero-tagline"><span class="key">tagline:</span> <span class="str">"I build things that live on the internet — from rule-based AI coaching tools to cross-platform desktop apps."</span></p>
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-primary" data-target="projects">▶ Run Projects</a>
+              <a href="assets/Sri_Varshini_Resume.pdf" download class="btn btn-secondary">⬇ Download Resume</a>
+              <a href="#contact" class="btn btn-ghost" data-target="contact">✉ Contact Me</a>
+            </div>
+            <div class="hero-socials">
+              <a href="https://github.com/srivarshinisathishkumar" target="_blank" rel="noopener" aria-label="GitHub">GitHub ↗</a>
+              <a href="https://linkedin.com/in/sri-varshini-s" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn ↗</a>
+              <a href="mailto:Varshinisrisv@gmail.com" aria-label="Email">Email ↗</a>
+            </div>
+          </div>
+          <p class="code-line">{"}"};</p>
+        </div>
+      </section>
+
+      <section class="code-section" id="about">
+        <div class="section-inner">
+          <p class="section-heading"># About.md</p>
+          <div class="about-grid">
+            <div class="about-text">
+              <p>I'm a final-year B.Tech Information Technology student and aspiring Full Stack Developer, based in Namakkal, Tamil Nadu. My work sits across the MERN-adjacent stack — React, Vite, JavaScript — and Core Java with MySQL on the backend.</p>
+              <p>I've shipped a production full-stack web app end to end: designed, built, and deployed live on Vercel with a public GitHub repository. I care about clean component architecture, thoughtful database design (CRUD, ERDs, multi-tenant schemas), and interfaces that are responsive by default rather than as an afterthought.</p>
+              <p>Beyond code, I've presented technical research papers at inter-college symposiums and enjoy the collaborative side of building — translating requirements into working UI, debugging as a team, and iterating fast.</p>
+            </div>
+            <div class="about-terminal">
+              <div class="terminal-header"><span></span><span></span><span></span> bash</div>
+              <div class="terminal-body">
+                <p><span class="prompt">$</span> whoami</p>
+                <p class="terminal-out">sri-varshini-s</p>
+                <p><span class="prompt">$</span> cat focus.txt</p>
+                <p class="terminal-out">Full Stack Development</p>
+                <p class="terminal-out">Database Design (MySQL)</p>
+                <p class="terminal-out">OOP &amp; Core Java</p>
+                <p><span class="prompt">$</span> location --show</p>
+                <p class="terminal-out">Namakkal, Tamil Nadu, India</p>
+                <p><span class="prompt">$</span> <span class="cursor">▍</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="code-section" id="skills">
+        <div class="section-inner">
+          <p class="section-heading">{"{"} Skills.json</p>
+          <div class="skills-grid" id="skillsGrid"></div>
+          <p class="code-line closing-brace">{"}"}</p>
+        </div>
+      </section>
+
+      <section class="code-section" id="projects">
+        <div class="section-inner">
+          <p class="section-heading">// Projects.jsx</p>
+          <div class="project-cards" id="projectCards"></div>
+        </div>
+      </section>
+
+      <section class="code-section" id="experience">
+        <div class="section-inner">
+          <p class="section-heading"># Experience.md</p>
+          <div class="git-log">
+            <div class="git-commit">
+              <div class="git-dot"></div>
+              <div class="git-commit-body">
+                <p class="git-hash">commit a1b2c3d <span class="git-branch">(HEAD → web-dev-internship)</span></p>
+                <p class="git-title">Web Development Intern</p>
+                <ul>
+                  <li>Built responsive, cross-browser websites using HTML, CSS, JavaScript and Bootstrap, gaining hands-on frontend experience.</li>
+                  <li>Collaborated within a team environment to translate requirements into functional UI components.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="git-commit">
+              <div class="git-dot"></div>
+              <div class="git-commit-body">
+                <p class="git-hash">commit e4f5g6h <span class="git-branch">(java-internship)</span></p>
+                <p class="git-title">Java Intern</p>
+                <ul>
+                  <li>Strengthened Core Java and OOP skills through project-based learning and code reviews.</li>
+                  <li>Contributed to backend logic development and database-integrated application modules.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <p class="edit-note">Note: add company names and dates here to make this section fully ATS-ready.</p>
+        </div>
+      </section>
+
+      <section class="code-section" id="education">
+        <div class="section-inner">
+          <p class="section-heading"># Education.md</p>
+          <div class="edu-card">
+            <p class="edu-degree">Bachelor of Technology (B.Tech) — Information Technology</p>
+            <p class="edu-school">Shree Venkateshwara Hi Tech Engineering College, Erode, Tamil Nadu</p>
+            <p class="edu-date">Aug 2023 — Present (Final Year)</p>
+          </div>
+          <p class="section-heading" style="margin-top:2rem">// Certifications.jsx</p>
+          <p class="edit-note">No certifications listed on your resume yet — add any completed courses (e.g. NPTEL, Coursera, Udemy) here to strengthen this section.</p>
+        </div>
+      </section>
+
+      <section class="code-section" id="contact">
+        <div class="section-inner">
+          <p class="section-heading">// Contact.js</p>
+          <div class="contact-grid">
+            <div class="contact-info">
+              <p><span class="key">email:</span> <a href="mailto:Varshinisrisv@gmail.com" class="str">"Varshinisrisv@gmail.com"</a></p>
+              <p><span class="key">phone:</span> <a href="tel:+919384898715" class="str">"+91 93848 98715"</a></p>
+              <p><span class="key">linkedin:</span> <a href="https://linkedin.com/in/sri-varshini-s" target="_blank" rel="noopener" class="str">"linkedin.com/in/sri-varshini-s"</a></p>
+              <p><span class="key">github:</span> <a href="https://github.com/srivarshinisathishkumar" target="_blank" rel="noopener" class="str">"github.com/srivarshinisathishkumar"</a></p>
+              <p><span class="key">location:</span> <span class="str">"Namakkal, Tamil Nadu, India"</span></p>
+            </div>
+            <form class="contact-form" id="contactForm" aria-label="Contact form">
+              <label for="name">name</label>
+              <input type="text" id="name" name="name" required placeholder="Your name">
+              <label for="email">email</label>
+              <input type="email" id="email" name="email" required placeholder="you@example.com">
+              <label for="message">message</label>
+              <textarea id="message" name="message" rows="4" required placeholder="Say hello..."></textarea>
+              <button type="submit" class="btn btn-primary" style="width:100%">▶ Send Message</button>
+              <p class="form-status" id="formStatus" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<div class="statusbar">
+  <span class="status-item">⎇ main</span>
+  <span class="status-item" id="statusSection">Hero.jsx</span>
+  <span class="status-item">UTF-8</span>
+  <span class="status-item spacer"></span>
+  <span class="status-item" id="statusClock"></span>
+  <span class="status-item">Namakkal, IN</span>
+  <button class="status-item scrolltop" id="scrollTop" aria-label="Scroll to top">↑ Top</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
